@@ -12,7 +12,6 @@
 body {
   /* 背景樣式：顏色、圖片、重複、尺寸、位置與固定模式 */
   background-color: #180c0e;
-  background-image: url('imagesbg.jpg');
   background-repeat: no-repeat;
   background-size: 96% auto;
   background-position: center top;
