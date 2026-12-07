@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>照片集</title>
+  <link rel="stylesheet" href="song.css">
+</head>
+
+<body text="#ffffff" link="#ffd5d5" vlink="#ffd5d5" alink="#ffffff">
+
+  <table width="1000" align="center" border="0" cellpadding="0" cellspacing="0" class="main-wrapper">
+    <tr>
+      <td>
+
+        <!-- 跨頁導覽列 -->
+       <!-- 跨頁導覽列 (講義：透明圓角方塊按鈕) -->
+       <!-- 子頁面共用導覽列：左上角圖片回首頁 + 5 個圓角按鈕 -->
+        <table width="100%" border="0" cellpadding="10" cellspacing="0" class="header-bg">
+          <tr align="center">
+            <!-- 左上角回首頁圖片按鈕 -->
+            <td width="12%" align="center" valign="middle">
+              <a href="index.html" title="回到首頁">
+                <img src="mingi.png" width="48" height="48" alt="回首頁" class="home-img-btn">
+              </a>
+            </td>
+            <!-- 5 個圓角按鈕 (記得將目前所在頁面的 a 加上 class="active") -->
+            <td class="block-button" width="17.6%" valign="middle">
+              <a href="aboutme.html">關於旼琦</a>
+            </td>
+            <td class="block-button" width="17.6%" valign="middle">
+              <a href="music.html">音樂</a>
+            </td>
+            <td class="block-button" width="17.6%" valign="middle">
+              <a href="videos.html">影片</a>
+            </td>
+            <td class="block-button" width="17.6%" valign="middle">
+              <a href="gallery.html">照片</a>
+            </td>
+            <td class="block-button" width="17.6%" valign="middle">
+              <a href="links.html">相關網站</a>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+
+        <!-- 照片單元 -->
+        <table width="90%" align="center" border="0" cellpadding="0" cellspacing="0">
+          <tr>
+            <td>
+             
+              <h2><font color="#ffffff" class="title-font">Selected Moments</font></h2>
+              <p><font color="#e0d0d0" size="3">宋旼琦的可愛時刻</font></p>
+            </td>
+          </tr>
+        </table>
+
+        <br>
+
+        <!-- 照片跑馬燈 -->
+        <table width="90%" align="center" border="0" cellpadding="0" cellspacing="0">
+          <tr>
+            <td align="center">
+              <marquee width="850" behavior="alternate" scrollamount="10" onmouseover="this.stop();" onmouseout="this.start();">
+                <img src="images1.jpg" width="240" height="250" alt="旼琦照片一" border="1">&nbsp;&nbsp;&nbsp;&nbsp;
+                <img src="images2.jpg" width="240" height="250" alt="旼琦照片二" border="1">&nbsp;&nbsp;&nbsp;&nbsp;
+                <img src="images3.jpg" width="240" height="250" alt="旼琦照片三" border="1">&nbsp;&nbsp;&nbsp;&nbsp;
+                <img src="images5.jpg" width="240" height="250" alt="旼琦照片四" border="1">&nbsp;&nbsp;&nbsp;&nbsp;
+              </marquee>
+            </td>
+          </tr>
+        </table>
+
+        <br><br>
+
+        <!-- 精選相片表格 -->
+        <table width="90%" align="center" border="1" cellpadding="12" cellspacing="0" class="card-bg">
+          <tr class="table-header-red">
+            <td colspan="3" align="center">
+              <b><font color="#ffffff" size="4">MINGI IN FOCUS</font></b>
+            </td>
+          </tr>
+          <tr>
+            <td align="center" width="33%">
+              <img src="images11.jpg" width="250" alt="旼琦照片一" border="1"><br>
+              <font size="2" color="#ffd5d5"><b>Moments 01</b></font>
+            </td>
+            <td align="center" width="33%">
+              <img src="images12.jpg" width="250" alt="旼琦照片二" border="1"><br>
+              <font size="2" color="#ffd5d5"><b>Moments 02</b></font>
+            </td>
+            <td align="center" width="33%">
+              <img src="images13.jpg" width="250" height="312" alt="旼琦照片三" border="1"><br>
+              <font size="2" color="#ffd5d5"><b>Moments 03</b></font>
+            </td>
+          </tr>
+        </table>
+
+        <br><br><br>
+
+        <table width="100%" border="0" cellpadding="20" cellspacing="0" class="footer-bg">
+          <tr>
+            <td align="center">
+              <font color="#f0dddd" size="2" class="title-font">LAI XIAOXUAN · 資工二 · 賴孝亘</font>
+            </td>
+          </tr>
+        </table>
+
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
